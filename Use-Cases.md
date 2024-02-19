@@ -12,7 +12,7 @@ All the use cases are listed here.
 * create subject (teacher)
 * remove subject (teacher)
 * change subject (teacher)
-* subscribe to subject (student)
+* (un)subscribe to subject (student)
 ### Project
 * create project (teacher)
 * remove project (teacher)
