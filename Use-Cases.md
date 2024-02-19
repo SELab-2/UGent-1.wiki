@@ -18,7 +18,7 @@ All the use cases are listed here.
 * remove project (teacher)
 * change project (teacher)
 * change visibility (teacher)
-* create group for project (teacher)
+* create group for project (teacher/student)
 * submit project (student)
 
 
