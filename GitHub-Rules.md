@@ -18,7 +18,7 @@ Tip: use [shelving](https://www.jetbrains.com/help/idea/shelving-and-unshelving-
 - Assign correct label
 
 ## Reviewing
-- [request review from frontend/backend lead + technical lead + team lead](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review).
+- [request review](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review) from frontend/backend lead + technical lead + team lead (@axellorreyne).
 - [resolve change requests and rerequest review](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews).
 - start merge process below when all change requests are resolved.
 
