@@ -20,5 +20,5 @@ All the use cases are listed here.
 * change visibility (teacher)
 * create group for project (teacher/student)
 * submit project (student)
-
+* join group (student)
 
