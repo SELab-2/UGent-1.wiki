@@ -10,19 +10,19 @@ Tip: use [shelving](https://www.jetbrains.com/help/idea/shelving-and-unshelving-
 
 
 # PR rules
-## creating
+## Creating
 - Create PR from current branch into `develop` branch
 - Name can be longer than commit message + more descriptive.
 - Link issue in description (e.g "fixes #42").
 - Assign yourself and possible partner
 - Assign correct label
 
-## reviewing
+## Reviewing
 - [request review from frontend/backend lead + team leader](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review).
 - [resolve change requests and rerequest review](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews).
 - start merge process below when all change requests are resolved.
 
-## merging
+## Merging
 - merge `develop` branch into current branch on **local machine** FIRST (easier to solve merge conflicts using the [Git Merge Dialog](https://www.jetbrains.com/guide/java/tutorials/resolving-git-merge-conflicts/git-merge-dialog/#:~:text=You%20can%20do%20this%20by,us%20there%20are%20merge%20conflicts.)
 - merge current branch onto `develop` branch on **github** AFTER using the pull request.
 - delete branch upon completion
