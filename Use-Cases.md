@@ -9,9 +9,9 @@ All the use cases are listed here.
 * change information about teacher (admin)
 * change information about student (admin)
 ### Subject
-* create subject (admin)
-* remove subject (admin)
-* change subject (admin)
+* create subject (teacher)
+* remove subject (teacher)
+* change subject (teacher)
 ### Project
 * create project (teacher)
 * remove project (teacher)
