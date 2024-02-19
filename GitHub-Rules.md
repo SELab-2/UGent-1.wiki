@@ -9,7 +9,7 @@
 Tip: use [shelving](https://www.jetbrains.com/help/idea/shelving-and-unshelving-changes.html) option available in all JetBrains IDE software when code is not ready for commit but you want to switch between branches/issues
 
 
-# PR regels
+# PR rules
 ## name + description
 - Name can be longer than commit message + more descriptive.
 - Link issue in description (e.g "fixes #42").
