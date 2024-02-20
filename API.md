@@ -13,12 +13,17 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 
 ### Teacher
 
+| Method | Endpoint | Description |
+|----------|----------|----------|
+| DELETE | /user/{userid} | remove this user |
+| POST | /user | create a new user |
+| PUT | /user/{userid} | update user data |
 
 
 ### Student
 
 | Method | Endpoint | Description |
 |----------|----------|----------|
-| GET | /{user_id}/subjects | request all user data |
-| GET | /{user_id}/subjects | request all subjects subscribed to |
-| GET | /{userid}/projects | request all projects |
+| POST | /subject| create a new subject |
+| DELETE | /subject/{subject_id} | delete subject with given id |
+| PUT | /subject/{subject_id} | update subject data |
