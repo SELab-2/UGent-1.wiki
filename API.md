@@ -3,13 +3,10 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 ## API requests
 (Work in progress)
 ### Admin
-
+(Admins should be able to perform every request, they will have no restrictions.)
 | Method | Endpoint | Description |
 |----------|----------|----------|
-| DELETE | /user/{userid} | remove this user |
 | POST | /user | create a new user |
-| PUT | /user/{userid} | update user data |
-
 
 ### Teacher
 
@@ -21,9 +18,9 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 
 ### Student
 
+(These actions can only be performed by the student on his own data.)
 | Method | Endpoint | Description |
 |----------|----------|----------|
 | DELETE | /user/{userid} | remove this user |
-| POST | /user | create a new user |
 | PUT | /user/{userid} | update user data |
 
