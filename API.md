@@ -18,9 +18,8 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 
 ### Student
 
-(These actions can only be performed by the student on his own data.)
 | Method | Endpoint | Description |
 |----------|----------|----------|
-| DELETE | /user/{userid} | remove this user |
-| PUT | /user/{userid} | update user data |
+| DELETE | /user/{userid} | remove the user (can only remove themself) |
+| PUT | /user/{userid} | update user data (can only update own data) |
 
