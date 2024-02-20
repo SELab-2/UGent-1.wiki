@@ -1,5 +1,9 @@
-### Authentication
+We will probably be using [swagger/openAPI](https://swagger.io/docs/specification/about/) for our API implementation.
 
-We could use an API key that is created when a user makes an account, this way we could verify if the user is allowed to request certain data.
+## API requests
 
-### API requests
+### Admin
+
+### Teacher
+
+### Student
