@@ -135,7 +135,7 @@ All the use cases are listed here.
 | Post-conditions | The solution of the student is submitted. |
 | Actors | Student |
 | Normal flow | <ol><li>Student chooses a specific project</li><li>Student clicks on the submit button</li><li>Student confirms the submission for the project</li><li>The system stores the submission</li><li>The system sends a message to the student that the submission is succesfull</li></ol> |
-| Alternative flow | Student does not confirm submission: <ol><li>The submission will be aborted and returned to the previous screen.</li></ol> Submission does not meet requirements: <ol><li>The system denies the submission and sends a message to the student</li><li>Return to the previous screen</li></ol> |
+| Alternative flow | Student does not confirm submission: <ol><li>The submission will be aborted and returned to the previous screen.</li></ol> Submission does not meet requirements: <ol><li>The system denies the submission and sends a message to the student.</li><li>Return to the previous screen.</li></ol> |
 
 | Title | join group (student) |
 | :--- | :--- |
@@ -144,4 +144,4 @@ All the use cases are listed here.
 | Post-conditions | The student joins the group. |
 | Actors | Student |
 | Normal flow | <ol><li>Student chooses a specific project</li><li>Student chooses a specific group</li><li>Student clicks the join button</li><li>The student confirms joining the group</li><li>The system puts the student in the group</li><li>The system sends a message to all group members that a new student has joined</li></ol> |
-| Alternative flow | Student does not confirm joining the group: <ol><li>Joining the group will be aborted and returned to the previous screen.</li></ol> The group is full: <ol><li>The system denies joining the group and sends a message to the student</li><li>Return to the previous screen</li></ol>|
+| Alternative flow | Student does not confirm joining the group: <ol><li>Joining the group will be aborted and returned to the previous screen.</li></ol> The group is full: <ol><li>The system denies joining the group and sends a message to the student.</li><li>Return to the previous screen.</li></ol>|
