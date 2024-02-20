@@ -2,12 +2,9 @@
 All the use cases are listed here.
 ## All Use Cases
 ### User Management
-* create teacher (admin)
-* remove teacher (admin)
-* create student (admin)
-* remove student (admin)
-* change information about teacher (admin)
-* change information about student (admin)
+* create teacher/student (admin)
+* remove teacher/student (admin)
+* change information about teacher/student (admin)
 ### Subject
 * create subject (teacher)
 * remove subject (teacher)
@@ -22,23 +19,67 @@ All the use cases are listed here.
 * submit project (student)
 * join group (student)
 ## Details Use Cases
-### User Management
-| Title | create teacher (admin) |
-| --- | --- |
-| Description | A new teacher must be created in the system. |
+### User Management Details
+| Title | create teacher/student (admin) |
+| :--- | :--- |
+| Description | A new teacher/student must be created in the system. |
 | Pre-conditions | The admin is logged in. |
-| Post-conditions | A new teacher has been added. |
+| Post-conditions | A new teacher/student has been added. |
 | Actors | Admin |
-| Normal flow | <ol>
-<li>Admin chooses to create a new user</li>
-<li>Admin fills in info of the new user </li>
-<li>Admin fills in info of the new user </li>
-<li>Admin fills in info of the new user </li>
-</ol>
-1. Admin chooses to create a new user 2. Admin fills in info of the new user 
-3. Admin confirms user creation 
-4. The system creates a new user 
-5. The system creates an automatic message to the new user with an automatically generated password |
-| Alternative flow | Admin does not confirm user creation: 
-1. This will be aborted and returned to the previous screen. |
+| Normal flow | <ol><li>Admin chooses to create a new teacher/student</li><li>Admin fills in info of the new teacher/student</li><li>Admin confirms the creation of the new teacher/student</li><li>The system creates a new teacher/student</li><li>The system creates an automatic message to the new teacher/student with an automatically generated password</li></ol> |
+| Alternative flow | Admin does not confirm user creation: <ol><li>The creation of the teacher/student will be aborted and returned to the previous screen.</li></ol> |
 
+| Title | remove teacher/student (admin) |
+| :--- | :--- |
+| Description | An existing teacher/student must be removed from the system. |
+| Pre-conditions | The admin is logged in and the teacher/student exists in the system. |
+| Post-conditions | The teacher/student is removed from the system. |
+| Actors | Admin |
+| Normal flow | <ol><li>Admin chooses to remove a specific teacher/student</li><li>Admin clicks on the remove button</li><li>Admin confirms the removal of the teacher/student</li><li>The system removes the teacher/student</li><li>The system sends a message to the teacher/student that his account has been removed</li></ol> |
+| Alternative flow | Admin does not confirm user removal: <ol><li>The removal of the teacher/student will be aborted and returned to the previous screen.</li></ol> |
+
+| Title | change information about teacher/student (admin) |
+| :--- | :--- |
+| Description | Information about a teacher/student is modified. |
+| Pre-conditions | The admin is logged in and the teacher/student exists in the system. |
+| Post-conditions | The teacher/student's information is updated. |
+| Actors | Admin |
+| Normal flow | <ol><li>Admin chooses to change the information about a specific teacher/student </li><li>Admin clicks on the change information button</li><li>Admin fills in the new information about the teacher/student</li><li>Admin confirms the information change of the teacher/student</li><li>The system changes the information about the teacher/student</li><li>The system sends a message to the teacher/student that there information has changed</li></ol> |
+| Alternative flow | Admin does not confirm information change: <ol><li>The new information changes will be discarded and returned to the previous screen.</li></ol> |
+### Subject Details
+| Title | create subject (teacher) |
+| :--- | :--- |
+| Description | A new subject must be created in the system. |
+| Pre-conditions | The teacher is logged in. |
+| Post-conditions | A new subject has been added. |
+| Actors | Teacher |
+| Normal flow | <ol><li>Teacher chooses to create a new subject</li><li>Teacher fills in the specifications of the new subject</li><li>Teacher confirms the creation of the new subject</li><li>The system creates the new subject</li></ol> |
+| Alternative flow | Teacher does not confirm subject creation: <ol><li>The creation of the subject will be aborted and returned to the previous screen.</li></ol> |
+
+| Title | remove subject (teacher) |
+| :--- | :--- |
+| Description | An existing subject must be removed from the system. |
+| Pre-conditions | The teacher who created the subject is logged in and the subject exists in the system. |
+| Post-conditions | The subject is removed from the system. |
+| Actors | Teacher |
+| Normal flow | <ol><li>Teacher chooses to remove a specific subject</li><li>Teacher clicks on the remove button</li><li>Teacher confirms the removal of the subject</li><li>The system removes the subject and unsubscribes all the students from the subject</li></ol> |
+| Alternative flow | Teacher does not confirm subject removal: <ol><li>The removal of the subject will be aborted and returned to the previous screen.</li></ol> |
+
+| Title | change information about subject (teacher) |
+| :--- | :--- |
+| Description | Information about a subject is modified. |
+| Pre-conditions | The Teacher who created the subject is logged in and the subject exists in the system. |
+| Post-conditions | The subject's information is updated. |
+| Actors | Teacher |
+| Normal flow | <ol><li>Teacher chooses to change the information about a specific subject</li><li>Teacher clicks on the change information button</li><li>Teacher fills in the new information about the subject</li><li>Teacher confirms the information change of the subject</li><li>The system changes the information about the subject</li><li>The system sends a message to the subscribed students that the information of the subject has changed</li></ol> |
+| Alternative flow | Teacher does not confirm information change: <ol><li>The new information changes will be discarded and returned to the previous screen.</li></ol> |
+
+| Title | (un)subscribe to subject (student) |
+| :--- | :--- |
+| Description | Students can (un)subscribe to a subject. |
+| Pre-conditions | Student is logged in. |
+| Post-conditions | Student (un)subscribed to a subject. |
+| Actors | Student |
+| Normal flow | <ol><li>Student chooses to (un)subscribe to a specific subject</li><li>Student clicks on the (un)subscribe button</li><li>Student confirms the (un)subscription to the subject</li><li>The system (un)subscribes the student to the subject</li></ol> |
+| Alternative flow | Student does not confirm (un)subscription: <ol><li>The (un)subscription will be canceled and returned to the previous screen.</li></ol> |
+### Project
