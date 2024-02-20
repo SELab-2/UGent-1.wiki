@@ -4,13 +4,21 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 
 ### Admin
 
+| Method | Endpoint | Description |
+|----------|----------|----------|
+| DELETE | /user/{userid} | remove this user |
+| POST | /user | create a new user |
+| PUT | /user/{userid} | update user data |
+
+
 ### Teacher
 
 
 
 ### Student
 
-| REQUEST | ENDPOINT | DESCRIPTION |
+| Method | Endpoint | Description |
 |----------|----------|----------|
-| GET | /subjects/{user_id} | request all subjects subscribed to |
-| GET | /projects/{userid} | request all projects |
+| GET | /{user_id}/subjects | request all user data |
+| GET | /{user_id}/subjects | request all subjects subscribed to |
+| GET | /{userid}/projects | request all projects |
