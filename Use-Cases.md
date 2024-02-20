@@ -21,4 +21,24 @@ All the use cases are listed here.
 * create group for project (teacher/student)
 * submit project (student)
 * join group (student)
+## Details Use Cases
+### User Management
+| Title | create teacher (admin) |
+| --- | --- |
+| Description | A new teacher must be created in the system. |
+| Pre-conditions | The admin is logged in. |
+| Post-conditions | A new teacher has been added. |
+| Actors | Admin |
+| Normal flow | <ol>
+<li>Admin chooses to create a new user</li>
+<li>Admin fills in info of the new user </li>
+<li>Admin fills in info of the new user </li>
+<li>Admin fills in info of the new user </li>
+</ol>
+1. Admin chooses to create a new user 2. Admin fills in info of the new user 
+3. Admin confirms user creation 
+4. The system creates a new user 
+5. The system creates an automatic message to the new user with an automatically generated password |
+| Alternative flow | Admin does not confirm user creation: 
+1. This will be aborted and returned to the previous screen. |
 
