@@ -23,6 +23,6 @@ Tip: use [shelving](https://www.jetbrains.com/help/idea/shelving-and-unshelving-
 - start merge process below when all change requests are resolved.
 
 ## Merging
-- merge `develop` branch into current branch on **local machine** FIRST (easier to solve merge conflicts using the [Git Merge Dialog](https://www.jetbrains.com/guide/java/tutorials/resolving-git-merge-conflicts/git-merge-dialog/#:~:text=You%20can%20do%20this%20by,us%20there%20are%20merge%20conflicts.))
-- merge current branch onto `develop` branch on **github** AFTER using the pull request.
+- merge `develop` branch into current branch on **local machine** *FIRST* (easier to solve merge conflicts using the [Git Merge Dialog](https://www.jetbrains.com/guide/java/tutorials/resolving-git-merge-conflicts/git-merge-dialog/#:~:text=You%20can%20do%20this%20by,us%20there%20are%20merge%20conflicts.))
+- merge current branch onto `develop` branch on **github** using the pull request interface *AFTER*.
 - delete branch upon completion
