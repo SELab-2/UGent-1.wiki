@@ -10,5 +10,6 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 
 ### Student
 
-GET: request all subjects subscribed to. \newline
+GET: request all subjects subscribed to.
+
 GET: request all projects.
