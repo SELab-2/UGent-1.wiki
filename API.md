@@ -20,10 +20,9 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 | DELETE | /subject/{subject_id} | delete subject with given id |
 | PUT | /subject/{subject_id} | update subject data |
 | GET | /subject/{subject_id} | get all data about a subject |
-
-| POST | /subject/project | create a new project for a subject |
-| DELETE | /subject/project | create a new project for a subject |
-| GET | /subject/project | create a new project for a subject |
+| POST | /subject/{subject_id}/project | create a new project for a subject |
+| DELETE | /subject/{subject_id}/project/{project_id} | delete a project from a subject |
+| GET | /subject/{subject_id}/project/{project_id} | get all data about a project |
 
 
 
