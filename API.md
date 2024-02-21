@@ -23,7 +23,7 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 | POST | /subject/{subject_id}/project | create a new project for a subject |
 | DELETE | /subject/{subject_id}/project/{project_id} | delete a project from a subject |
 | GET | /subject/{subject_id}/project/{project_id} | get all data about a project |
-
+| PUT | /subject/{subject_id}/project/{project_id} | update project data |
 
 
 ### Student
