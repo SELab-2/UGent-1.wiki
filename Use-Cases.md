@@ -15,6 +15,8 @@ All the use cases are listed here.
 * remove project (teacher)
 * change project (teacher)
 * change visibility of project (teacher)
+* list and download submissions (teacher)
+* archive project (teacher)
 * create group for project (teacher/student)
 * submit project (student)
 * join group (student)
@@ -81,7 +83,7 @@ All the use cases are listed here.
 | Post-conditions | Student (un)subscribed to a subject. |
 | Actors | Student |
 | Normal flow | <ol><li>Student chooses to (un)subscribe to a specific subject</li><li>Student clicks on the (un)subscribe button</li><li>Student confirms the (un)subscription to the subject</li><li>The system (un)subscribes the student to the subject</li></ol> |
-| Alternative flow | Student does not confirm (un)subscription: <ol><li>The (un)subscription will be canceled and returned to the previous screen.</li></ol> |
+| Alternative flow | Student does not confirm (un)subscription: <ol><li>The (un)subscription will be cancelled and returned to the previous screen.</li></ol> |
 ### Project Details
 | Title | create project (teacher) |
 | :--- | :--- |
@@ -89,7 +91,7 @@ All the use cases are listed here.
 | Pre-conditions | The teacher is logged in. |
 | Post-conditions | A new project has been added. |
 | Actors | Teacher |
-| Normal flow | <ol><li>Teacher chooses to create a new project</li><li>Teacher fills in the specifications of the new project</li><li>Teacher confirms the creation of the new project</li><li>The system creates the new project</li><li>The system sends a message to the subscribed students that a new project has been added</li></ol> |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses to create a new project</li><li>Teacher fills in the specifications of the new project</li><li>Teacher confirms the creation of the new project</li><li>The system creates the new project</li><li>The system sends a message to the subscribed students that a new project has been added</li></ol> |
 | Alternative flow | Teacher does not confirm project creation: <ol><li>The creation of the project will be aborted and returned to the previous screen.</li></ol> |
 
 | Title | remove project (teacher) |
@@ -98,7 +100,7 @@ All the use cases are listed here.
 | Pre-conditions | The teacher who created the subject where the project is from is logged in and the project exists in the system. |
 | Post-conditions | The project is removed from the system. |
 | Actors | Teacher |
-| Normal flow | <ol><li>Teacher chooses to remove a specific project</li><li>Teacher clicks on the remove button</li><li>Teacher confirms the removal of the project</li><li>The system removes the project</li></ol> |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses to remove a specific project</li><li>Teacher clicks on the remove button</li><li>Teacher confirms the removal of the project</li><li>The system removes the project</li></ol> |
 | Alternative flow | Teacher does not confirm project removal: <ol><li>The removal of the project will be aborted and returned to the previous screen.</li></ol> |
 
 | Title | change information about project (teacher) |
@@ -107,7 +109,7 @@ All the use cases are listed here.
 | Pre-conditions | The teacher who created the subject where the project is from is logged in and the project exists in the system. |
 | Post-conditions | The project's information is updated. |
 | Actors | Teacher |
-| Normal flow | <ol><li>Teacher chooses to change the information about a specific project</li><li>Teacher clicks on the change information button</li><li>Teacher fills in the new information about the project</li><li>Teacher confirms the information change of the project</li><li>The system changes the information about the project</li><li>The system sends a message to the subscribed students that the information of the project has changed</li></ol> |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses to change the information about a specific project</li><li>Teacher clicks on the change information button</li><li>Teacher fills in the new information about the project</li><li>Teacher confirms the information change of the project</li><li>The system changes the information about the project</li><li>The system sends a message to the subscribed students that the information of the project has changed</li></ol> |
 | Alternative flow | Teacher does not confirm information change: <ol><li>The new information changes will be discarded and returned to the previous screen.</li></ol> |
 
 | Title | change visibility of project (teacher) |
@@ -116,8 +118,26 @@ All the use cases are listed here.
 | Pre-conditions | The teacher who created the subject where the project is from is logged in and the project exists in the system. |
 | Post-conditions | The project's visibility is updated. |
 | Actors | Teacher |
-| Normal flow | <ol><li>Teacher chooses to change the visibility of a specific project</li><li>Teacher clicks on the change visibility button</li><li>Teacher confirms the visibility change of the project</li><li>The system changes the visibility of the project</li></ol> |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses to change the visibility of a specific project</li><li>Teacher clicks on the change visibility button</li><li>Teacher confirms the visibility change of the project</li><li>The system changes the visibility of the project</li></ol> |
 | Alternative flow | Teacher does not confirm visibility change: <ol><li>The new visibility changes will be discarded and returned to the previous screen.</li></ol> |
+
+| Title | list and download submissions (teacher) |
+| :--- | :--- |
+| Description | All project submissions are listed and downloaded in a folder. |
+| Pre-conditions | The teacher who created the subject where the project is from is logged in, the project exists in the system and has submissions. |
+| Post-conditions | All the submissions of the project are listed and downloaded. |
+| Actors | Teacher |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses to download the submissions of a specific project</li><li>Teacher clicks on the download submissions button</li><li>Teacher confirms the download of the submissions</li><li>The system lists all the submissions in a folder and downloads this folder on the computer of the teacher</li><li>The system sends a message to the teacher confirming the download</li></ol> |
+| Alternative flow | Teacher does not confirm the download of the submissions: <ol><li>The download will be cancelled and returned to the previous screen.</li></ol> |
+
+| Title | archive project (teacher) |
+| :--- | :--- |
+| Description | The whole project with submissions is archived and not visible to students. |
+| Pre-conditions | The teacher who created the subject where the project is from is logged in and the project exists in the system |
+| Post-conditions | The whole project with submission is stored in the archive and is not visible to students. |
+| Actors | Teacher |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses to archive a specific project</li><li>Teacher clicks on the archive button</li><li>Teacher confirms the archiving of the project</li><li>The system stores the project in the archive and makes the project invisible for the students</li></ol> |
+| Alternative flow | Teacher does not confirm the archiving of the project: <ol><li>The archiving is cancelled and returned to the previous screen.</li></ol> |
 
 | Title | create group for project (teacher/student) |
 | :--- | :--- |
@@ -125,7 +145,7 @@ All the use cases are listed here.
 | Pre-conditions | The teacher/student is logged in and the project is a group project. |
 | Post-conditions | A group is created for the project. |
 | Actors | Teacher and Student |
-| Normal flow | <ol><li>Teacher/Student chooses a specific project</li><li>Teacher/Student click on the create a group button</li><li>Teacher/Student confirm the creation of the group</li><li>The system creates a group for the specific project</li></ol> |
+| Normal flow | <ol><li>Teacher/Student chooses a specific subject</li><li>Teacher/Student chooses a specific project</li><li>Teacher/Student click on the create a group button</li><li>Teacher/Student confirm the creation of the group</li><li>The system creates a group for the specific project</li></ol> |
 | Alternative flow | Teacher/Student does not confirm group creation: <ol><li>The group creation will be aborted and returned to the previous screen.</li></ol> |
 
 | Title | submit project (student) |
@@ -134,7 +154,7 @@ All the use cases are listed here.
 | Pre-conditions | The student is logged in and the project exists in the system. |
 | Post-conditions | The solution of the student is submitted. |
 | Actors | Student |
-| Normal flow | <ol><li>Student chooses a specific project</li><li>Student clicks on the submit button</li><li>Student confirms the submission for the project</li><li>The system stores the submission</li><li>The system sends a message to the student that the submission is succesfull</li></ol> |
+| Normal flow | <ol><li>Student chooses a specific subject</li><li>Student chooses a specific project</li><li>Student clicks on the submit button</li><li>Student confirms the submission for the project</li><li>The system stores the submission</li><li>The system sends a message to the student that the submission is succesfull</li></ol> |
 | Alternative flow | Student does not confirm submission: <ol><li>The submission will be aborted and returned to the previous screen.</li></ol> Submission does not meet requirements: <ol><li>The system denies the submission and sends a message to the student.</li><li>Return to the previous screen.</li></ol> |
 
 | Title | join group (student) |
@@ -143,5 +163,5 @@ All the use cases are listed here.
 | Pre-conditions | The student is logged in, the group exists in the system and the project exists in the system. |
 | Post-conditions | The student joins the group. |
 | Actors | Student |
-| Normal flow | <ol><li>Student chooses a specific project</li><li>Student chooses a specific group</li><li>Student clicks the join button</li><li>The student confirms joining the group</li><li>The system puts the student in the group</li><li>The system sends a message to all group members that a new student has joined</li></ol> |
+| Normal flow | <ol><li>Student chooses a specific subject</li><li>Student chooses a specific project</li><li>Student chooses a specific group</li><li>Student clicks the join button</li><li>The student confirms joining the group</li><li>The system puts the student in the group</li><li>The system sends a message to all group members that a new student has joined</li></ol> |
 | Alternative flow | Student does not confirm joining the group: <ol><li>Joining the group will be aborted and returned to the previous screen.</li></ol> The group is full: <ol><li>The system denies joining the group and sends a message to the student.</li><li>Return to the previous screen.</li></ol>|
