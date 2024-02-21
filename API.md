@@ -7,6 +7,10 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 | Method | Endpoint | Description |
 |----------|----------|----------|
 | POST | /user | create a new user |
+| PUT | /user/{userid} | update user data |
+| DELETE | /user/{userid} | delete a user |
+| GET | /user/{userid} | get user data |
+
 
 ### Teacher
 
@@ -15,11 +19,20 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 | POST | /subject| create a new subject |
 | DELETE | /subject/{subject_id} | delete subject with given id |
 | PUT | /subject/{subject_id} | update subject data |
+| GET | /subject/{subject_id} | get all data about a subject |
+
+| POST | /subject/project | create a new project for a subject |
+| DELETE | /subject/project | create a new project for a subject |
+| GET | /subject/project | create a new project for a subject |
+
+
 
 ### Student
 
 | Method | Endpoint | Description |
 |----------|----------|----------|
-| DELETE | /user/{userid} | remove the user (can only remove themself) |
-| PUT | /user/{userid} | update user data (can only update own data) |
+| GET | /user | get all user data (can only access own data) |
+| PUT | /user | update user data (can only update own data) |
+| DELETE | /user | remove the user (can only remove themself) |
+
 
