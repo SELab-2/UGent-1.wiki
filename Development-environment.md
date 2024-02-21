@@ -31,6 +31,19 @@ Just run `docker compose up -d --build`
 * The backend is available at localhost:8000
 * The database is available at localhost:5432 with the login from .env
 
+## Troubleshooting
+* If the build or startup of the container shows timeout or other network errors, it may be a problem with docker's network ranges, especially on eduroam. You can fix this by making a new file /etc/docker/daemon.json and entering the following:
+```
+{
+  "bip": "10.200.0.1/24",
+  "default-address-pools":[
+    {"base":"10.201.0.0/16","size":24},
+    {"base":"10.202.0.0/16","size":24}
+  ]
+}
+```
+Then restart docker or just reboot and try again.
+
 ## 3. Start coding
 Changes in code will automatically update in the browser and backend, no need to reload anything
 
