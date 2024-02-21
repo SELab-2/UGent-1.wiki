@@ -6,7 +6,7 @@
 ## 1. Set up the .env file
 The .env file contains all kinds of settings for the frontend, backend and database. An example setup for development looks like this:
 
-`#./.env
+```#./.env
 DEBUG=1
 SECRET_KEY=development_key
 DJANGO_ALLOWED_HOSTS='localhost 127.0.0.1 [::1] django'
@@ -18,7 +18,7 @@ SQL_HOST=db
 SQL_PORT=5432
 DATABASE=postgres
 DJANGO_SUPERUSER_PASSWORD=abc
-DJANGO_SUPERUSER_EMAIL=abc@example.com`
+DJANGO_SUPERUSER_EMAIL=abc@example.com```
 
 > Notice the Django superuser credentials are inputted here.
 
