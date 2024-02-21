@@ -6,7 +6,7 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 (Admins should be able to perform every request, they will have no restrictions.)
 | Method | Endpoint | Description |
 |----------|----------|----------|
-| POST | /user | create a new user |
+| POST | /user | create a new user (returns the id)|
 | PUT | /user/{userid} | update user data |
 | DELETE | /user/{userid} | delete a user |
 | GET | /user/{userid} | get user data |
@@ -16,7 +16,7 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 
 | Method | Endpoint | Description |
 |----------|----------|----------|
-| POST | /subject| create a new subject |
+| POST | /subject| create a new subject (returns the id) |
 | DELETE | /subject/{subject_id} | delete subject with given id |
 | PUT | /subject/{subject_id} | update subject data |
 | GET | /subject/{subject_id} | get all data about a subject |
