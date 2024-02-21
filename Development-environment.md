@@ -18,7 +18,8 @@ SQL_HOST=db
 SQL_PORT=5432
 DATABASE=postgres
 DJANGO_SUPERUSER_PASSWORD=abc
-DJANGO_SUPERUSER_EMAIL=abc@example.com```
+DJANGO_SUPERUSER_EMAIL=abc@example.com
+```
 
 > Notice the Django superuser credentials are inputted here.
 
