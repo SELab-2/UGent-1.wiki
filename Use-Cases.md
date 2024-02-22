@@ -17,7 +17,7 @@ All the use cases are listed here.
 * change visibility of project (teacher)
 * list and download submissions (teacher)
 * archive project (teacher)
-> Milestone 2:
+> Milestone 3:
 > * add/upload test file (teacher)
 > * select/edit test file (teacher)
 > * list test files (teacher)
