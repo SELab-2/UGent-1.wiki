@@ -17,9 +17,15 @@ All the use cases are listed here.
 * change visibility of project (teacher)
 * list and download submissions (teacher)
 * archive project (teacher)
+> Milestone 2:
+> * add/upload test file (teacher)
+> * select/edit test file (teacher)
+> * list test files (teacher)
+> * remove test file (teacher)
 * create group for project (teacher/student)
 * submit project (student)
 * join group (student)
+
 ## Details Use Cases
 ### User Management Details
 | Title | create teacher/student (admin) |
@@ -138,6 +144,42 @@ All the use cases are listed here.
 | Actors | Teacher |
 | Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses to archive a specific project</li><li>Teacher clicks on the archive button</li><li>Teacher confirms the archiving of the project</li><li>The system stores the project in the archive and makes the project invisible for the students</li></ol> |
 | Alternative flow | Teacher does not confirm the archiving of the project: <ol><li>The archiving is cancelled and returned to the previous screen.</li></ol> |
+
+| Title | add/upload test file (teacher) |
+| :--- | :--- |
+| Description | Add a test file to a project. |
+| Pre-conditions | The teacher who created the subject where the project is from is logged in. |
+| Post-conditions | A new test file is added to the project. |
+| Actors | Teacher |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses a specific project</li><li>Teacher clicks on the test files button</li><li>The system lists all the existing test files</li><li>Teacher clicks on the add a test file button</li><li>Teacher chooses to upload his test file or create a new empty one</li><li>Teacher confirms his choose</li><li>The system saves the uploaded test file or creates a new one (depended on the choose)</li></ol> |
+| Alternative flow | Teacher does not confirm the creation/upload of a new test file: <ol><li>The creation/upload is aborted and returned to the previous screen.</li></ol> |
+
+| Title | select/edit test file (teacher) |
+| :--- | :--- |
+| Description | Select a test file for a project and give an option to edit this file. |
+| Pre-conditions | The teacher who created the subject where the project is from is logged in and a test file exists. |
+| Post-conditions | The selected test file is edited. |
+| Actors | Teacher |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses a specific project</li><li>Teacher clicks on the test files button</li><li>The system lists all the existing test files</li><li>Teacher selects a test file and clicks on the edit button</li><li>Teacher changes the test file and confirms the edit</li><li>The system saves the newly edited test file</li></ol> |
+| Alternative flow | Teacher does not confirm the editing of the test file: <ol><li>The editing is aborted and returned to the previous screen.</li></ol> |
+
+| Title | list test files (teacher) |
+| :--- | :--- |
+| Description | List all the test files of a project. |
+| Pre-conditions | The teacher who created the subject where the project is from is logged in and test files exist. |
+| Post-conditions | A list of all the test files of the project is shown. |
+| Actors | Teacher |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses a specific project</li><li>Teacher clicks on the test files button</li><li>The system lists all the existing test files</li></ol> |
+| Alternative flow | No test files are present for this project: <ol><li>The system returns an empty list.</li></ol> |
+
+| Title | remove test file (teacher) |
+| :--- | :--- |
+| Description | Select a test file for a project and remove this file. |
+| Pre-conditions | The teacher who created the subject where the project is from is logged in and a test file exists. |
+| Post-conditions | The selected test file is removed. |
+| Actors | Teacher |
+| Normal flow | <ol><li>Teacher chooses a specific subject</li><li>Teacher chooses a specific project</li><li>Teacher clicks on the test files button</li><li>The system lists all the existing test files</li><li>Teacher selects a test file and clicks on the remove button</li><li>Teacher confirms the removal of the test file</li><li>The system removes the selected test file</li></ol> |
+| Alternative flow | Teacher does not confirm the removal of the test file: <ol><li>The removal will be aborted and returned to the previous screen.</li></ol> |
 
 | Title | create group for project (teacher/student) |
 | :--- | :--- |
