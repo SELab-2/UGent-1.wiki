@@ -1,7 +1,8 @@
 We will probably be using [swagger/openAPI](https://swagger.io/docs/specification/about/) for our API implementation.
 
 ## API requests
-(Work in progress)
+
+
 ### Admin
 (Admins should be able to perform every request, they will have no restrictions.)
 | Method | Endpoint | Description | Status Code Success | 
@@ -39,6 +40,13 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 | GET| /user/subject/{subject_id}/project/{project_id} | get project submission | 200 |
 | POST | /user/subject/{subject_id}/group/{group_id} | join group | 200 |
 | GET | /user/subject/{subject_id}/group/{group_id} | get group members | 200 |
+
+
+### Status code on bad request
+*  401: This status code is returned when the client is unauthorized to perform this request. Example: This could happen when a user tries to delete another user.
+*  403: The user is unauthorized but known.
+*  404: wrong endpoint (could mean that the group/user/subject id's are wrong)
+
 
 
 
