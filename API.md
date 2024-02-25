@@ -38,12 +38,12 @@ We will probably be using [swagger/openAPI](https://swagger.io/docs/specificatio
 | GET | /user | get all user data (can only access own data) | 200 |
 | PUT | /user | update user data (can only update own data) | 200 |
 | DELETE | /user | remove the user (can only remove themself) | 200/204 (depends if you return the deletd data or not) |
-| POST | /user/subject/{subject_id} | subscribe to subject | 200 |
+| POST | /user/subject/{subject_id} | subscribe to subject | 201 |
 | PUT | /user/subject/{subject_id}| unsubscribe to subject | 200 |
-| POST | /user/subject/{subject_id}/project/{project_id} | submit project | 200 |
+| POST | /user/subject/{subject_id}/project/{project_id} | submit project | 201 |
 | PUT | /user/subject/{subject_id}/project/{project_id} | update project submission | 200 |
 | GET| /user/subject/{subject_id}/project/{project_id} | get project submission | 200 |
-| POST | /user/subject/{subject_id}/project/{project_id}/group/{group_id} | join group | 200 |
+| POST | /user/subject/{subject_id}/project/{project_id}/group/{group_id} | join group | 201 |
 | GET | /user/subject/{subject_id}/project/{project_id}/group/{group_id} | get group data (members, ...)| 200 |
 
 
