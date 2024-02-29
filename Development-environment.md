@@ -25,7 +25,7 @@ DJANGO_SUPERUSER_EMAIL=abc@example.com
 
 ## 2. Start the Docker compose service
 This will start the frontend, backend and database containers.
-Just run `docker compose up -d --build`
+Just run `make start`
 
 * The frontend is available at localhost:3000
 * The backend is available at localhost:8000
@@ -47,4 +47,8 @@ Then restart docker or just reboot and try again.
 ## 3. Start coding
 Changes in code will automatically update in the browser and backend, no need to reload anything
 
-
+### Makefile shortcuts
+There is a Makefile script with handy actions you can run from the terminal, such as:
+* make start: Does the relevant docker compose up command
+* make stop: Does the relevant docker compose down command
+* make lint: Lints both Frontend and Backend locally and gives the results (If empty, you're good.)
