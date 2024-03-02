@@ -11,6 +11,7 @@ To run all backend Unit and Integration tests, you can use:
 To get an overview of the code's coverage, use:
 
 `docker exec -it pigeonhole-backend coverage run manage.py test backend/`
+
 ` docker exec -it pigeonhole-backend coverage report`
 
 
