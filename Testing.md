@@ -14,6 +14,8 @@ To get an overview of the code's coverage, use:
 
 `docker exec -it pigeonhole-backend coverage report`
 
+## Fill database with testdata
 
+`docker exec -it pigeonhole-backend python manage.py loaddata backend/fixtures.json`
 
 
