@@ -16,6 +16,8 @@ To get an overview of the code's coverage, use:
 
 ## Fill database with testdata
 
+To quickly fill the database with dummy data to test the application:
+
 `docker exec -it pigeonhole-backend python manage.py loaddata backend/fixtures.json`
 
 
