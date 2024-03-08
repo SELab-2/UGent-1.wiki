@@ -4,6 +4,9 @@ All the use cases are listed here.
 ### User Management
 * remove teacher/student (admin)
 * change information about teacher/student (admin)
+* remove privileges (admin)
+* give privileges (admin)
+* request privileges (student)
 ### Course
 * create course (teacher)
 * remove course (teacher)
@@ -49,6 +52,33 @@ All the use cases are listed here.
 | Actors | Admin |
 | Normal flow | <ol><li>Admin chooses to change the information about a specific teacher/student </li><li>Admin clicks on the change information button</li><li>Admin fills in the new information about the teacher/student</li><li>Admin confirms the information change of the teacher/student</li><li>The system changes the information about the teacher/student</li><li>The system sends a message to the teacher/student that there information has changed</li></ol> |
 | Alternative flow | Admin does not confirm information change: <ol><li>The new information changes will be discarded and returned to the previous screen.</li></ol> |
+
+| Title | remove privileges (admin) |
+| :--- | :--- |
+| Description | The privileges of the selected teacher need to be removed. |
+| Pre-conditions | The admin is logged in and the teacher exists in the system. |
+| Post-conditions | The teacher has become a student and has no privileges. |
+| Actors | Admin |
+| Normal flow | <ol><li>Admin chooses to change the privileges of a specific student</li><li>Admin clicks on the remove teacher button</li><li>Admin confirms the changes</li><li>The system removes the teachers privileges and the teacher becomes a student</li><li>The system sends a message to the teacher that there privileges have been removed</li></ol> |
+| Alternative flow | Admin does not confirm changes: <ol><li>The privilege changes will be discarded and returned to the previous screen.</li></ol> |
+
+| Title | give privileges (admin) |
+| :--- | :--- |
+| Description | The selected student gets teacher privileges. |
+| Pre-conditions | The admin is logged in and the student exists in the system. |
+| Post-conditions | The student has become a teacher with privileges. |
+| Actors | Admin |
+| Normal flow | <ol><li>Admin chooses to change the privileges of a specific student</li><li>Admin clicks on the make teacher button</li><li>Admin confirms the changes</li><li>The system gives the student privileges and the student becomes a teacher</li><li>The system sends a message to the student that there privileges have been given</li></ol> |
+| Alternative flow | Admin does not confirm changes: <ol><li>The privilege changes will be discarded and returned to the previous screen.</li></ol> |
+
+| Title | request privileges (student) |
+| :--- | :--- |
+| Description | A student can request privileges to become a teacher. |
+| Pre-conditions | The student is logged in. |
+| Post-conditions | The student has requested privileges from the admin to become a teacher. |
+| Actors | Student |
+| Normal flow | <ol><li>Student chooses to change the information about his profile</li><li>Student clicks on the request teacher privileges button</li><li>Student confirms the changes</li><li>The system requests the privileges for that student (waiting to be accepted by the admin)</li></ol> |
+| Alternative flow | Student does not confirm changes: <ol><li>The privilege changes will be discarded and returned to the previous screen.</li></ol> |
 ### Course Details
 | Title | create course (teacher) |
 | :--- | :--- |
