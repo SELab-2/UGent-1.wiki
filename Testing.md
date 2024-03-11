@@ -32,17 +32,17 @@ TODO
 A Testcase is a closed test that creates a mock database in RAM. Tests are executed sequentially, so note that tests in one TestCase influence each other.
 
 For every class we test:
-* Every route
+* Every route with valid id's
 * Every route with invalid id's (when multiple id's verify for all)
 * Relations between fields (example: are dates correct?)
 
 We use different response status codes in the API, as is illustrated for every authentication level below:
 * Admin Teacher: the admin is allowed to perform every valid action, every invalid action should throw a HTTP_404_NOT_FOUND
-* Teacher
-* Student:
+* Teacher: the teacher is allowed to acces all his objects and create all objects, when accessing actions of another teacher the response should return HTTP_403_FORBIDDEN 
+* Student: a student is only allowed to manage his own submissions and view the objects to which it has acces, otherwise return HTTP_403_FORBIDDEN 
 * Unauthorised: every response should return HTTP_403_FORBIDDEN
 
-Sucessful action response codes: status.HTTP_200_OK, HTTP_201_CREATED, HTTP_204_NO_CONTENT
+Successful action response codes: status.HTTP_200_OK, HTTP_201_CREATED, HTTP_204_NO_CONTENT
 
 
 
