@@ -1,4 +1,4 @@
-We will probably be using [swagger/openAPI](https://swagger.io/docs/specification/about/) for our API implementation.
+You can check the [swagger/openAPI](https://swagger.io/docs/specification/about/) UI for our API implementation on the API route /swagger.
 
 ## API requests
 
