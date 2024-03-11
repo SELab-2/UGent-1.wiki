@@ -38,10 +38,11 @@ For every class we test:
 
 We use different response status codes in the API, as is illustrated for every authentication level below:
 * Admin Teacher: the admin is allowed to perform every valid action, every invalid action should throw a HTTP_404_NOT_FOUND
-* Teacher: the teacher is allowed to acces all his objects and create all objects, when accessing actions of another teacher the response should return HTTP_403_FORBIDDEN 
+* Teacher: the teacher is allowed to acces all his objects and create all objects, when accessing actions of another teacher the response should return HTTP_403_FORBIDDEN
 * Student: a student is only allowed to manage his own submissions and view the objects to which it has acces, otherwise return HTTP_403_FORBIDDEN 
 * Unauthorised: every response should return HTTP_403_FORBIDDEN
 
+When an action is both invalid and forbidden, the forbidden response code should be returned or else non authorised user could get knowledge of the information in the database.
 Successful action response codes: status.HTTP_200_OK, HTTP_201_CREATED, HTTP_204_NO_CONTENT
 
 
