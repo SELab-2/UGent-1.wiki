@@ -21,7 +21,13 @@ To quickly fill the database with dummy data to test the application:
 `docker exec -it pigeonhole-backend python manage.py loaddata backend/fixtures.json`
 
 ## Model testing guidelines
-TODO
+Following should be tested in the modeltests:
+* Creating, updating, deleting every object
+* Validating model fields
+* Relations between models
+* Content of the database
+* Later: file structure
+
 ## API testing guidelines
 4 Django TestCase classes for every view, each in a seperate file:
 * Admin Teacher
@@ -35,6 +41,7 @@ For every class we test:
 * Every route with valid id's
 * Every route with invalid id's (when multiple id's verify for all)
 * Relations between fields (example: are dates correct?)
+* Every action should be tested performed by every actor, because most actions differ between different authentication levels
 
 We use different response status codes in the API, as is illustrated for every authentication level below:
 * Admin Teacher: the admin is allowed to perform every valid action, every invalid action should throw a HTTP_404_NOT_FOUND
