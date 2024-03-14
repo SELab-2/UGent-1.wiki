@@ -9,7 +9,7 @@ The .env file contains all kinds of settings for the frontend, backend and datab
 ```#./.env
 DEBUG=1
 SECRET_KEY=development_key
-DJANGO_ALLOWED_HOSTS='localhost 127.0.0.1 [::1] django'
+DJANGO_ALLOWED_HOSTS='localhost example.com 127.0.0.1 [::1] django'
 SQL_ENGINE=django.db.backends.postgresql
 SQL_DATABASE=pigeonhole_dev
 SQL_USER=pigeonhole
