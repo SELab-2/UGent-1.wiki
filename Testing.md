@@ -35,7 +35,7 @@ Following should be tested in the modeltests:
 * Student
 * Unauthorised
 
-A Testcase is a closed test that creates a mock database in RAM. Tests are executed sequentially, so note that tests in one TestCase influence each other.
+A Testcase is a closed test that creates a mock database in RAM. Setup will be re-executed for every test.
 
 For every class we test:
 * Every route with valid id's
