@@ -7,24 +7,24 @@
 The .env file contains all kinds of settings for the frontend, backend and database. An example setup for development looks like this:
 
 ```#./.env
-DEBUG=1
-SECRET_KEY=development_key
-DJANGO_ALLOWED_HOSTS='localhost 127.0.0.1 [::1] django example.com'
-SQL_ENGINE=django.db.backends.postgresql
-SQL_DATABASE=pigeonhole_dev
-SQL_USER=pigeonhole
-SQL_PASSWORD=password
-SQL_HOST=pigeonhole-database
-SQL_PORT=5432
 DATABASE=postgres
-DJANGO_SUPERUSER_PASSWORD=abc
+DEBUG=1
+DJANGO_ALLOWED_HOSTS='localhost 127.0.0.1 [::1] django example.com'
 DJANGO_SUPERUSER_EMAIL=abc@example.com
-OAUTH_CLIENT_ID=<secret>
-OAUTH_TENANT_ID=<secret>
-OAUTH_CLIENT_SECRET=<secret>
+DJANGO_SUPERUSER_PASSWORD=abc
 FRONTEND_URL=http://localhost:3000
 NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
 NEXT_PUBLIC_REDIRECT_URL=/redirect
+OAUTH_CLIENT_ID=1234
+OAUTH_CLIENT_SECRET=1234
+OAUTH_TENANT_ID=1234
+SECRET_KEY=development_key
+SQL_DATABASE=pigeonhole_dev
+SQL_ENGINE=django.db.backends.postgresql
+SQL_HOST=pigeonhole-database
+SQL_PASSWORD=password
+SQL_PORT=5432
+SQL_USER=pigeonhole
 ```
 
 > Notice the Django superuser credentials are inputted here.
