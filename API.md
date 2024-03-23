@@ -48,9 +48,11 @@ You can check the [swagger/openAPI](https://swagger.io/docs/specification/about/
 
 
 ### Status code on bad request
+*  400: Bad request, response contains what went wrong
 *  401: This status code is returned when the client is unauthorized to perform this request. Example: This could happen when a user tries to delete another user.
 *  403: The user is unauthorized but known.
 *  404: wrong endpoint (could mean that the group/user/course id's are wrong)
+*  405: Action is not supported
 
 
 
