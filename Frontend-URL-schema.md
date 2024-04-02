@@ -1,0 +1,1 @@
+Check Figma mockup comments: https://www.figma.com/file/ti4MzGL5gtKkHX9yuyBAbS/Mockups?type=design&node-id=110%3A920&mode=design&t=zeIUrl2VDXbrePwF-1
