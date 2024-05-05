@@ -16,9 +16,9 @@
 ```
 > dit bestand / deze extensie is niet toegestaan
 
-`
+```
 - folders
-`
+```
 > er mogen geen mappen in de indiening, enkel een verzameling bestanden.
 
 ```
