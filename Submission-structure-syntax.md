@@ -5,6 +5,7 @@
 
 `
 ~ path/to/file.extension
+
 ~ .extension
 `
 
