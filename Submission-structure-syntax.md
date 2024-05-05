@@ -1,6 +1,6 @@
-`
+```
 + path/to/file.extension
-`
+```
 > Dit bestand is verplicht aanwezig
 
 `
