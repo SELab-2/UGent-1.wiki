@@ -76,7 +76,12 @@ To run the end-to-end tests you first need to make sure you have all packages in
 
 `npm i`
 
-After making sure all the packages are installed, you first start the docker container, after this you can run the end-to-end tests by running this command in the frontend directory:
+After installing all the packages, you need to make sure the database is filled with the correct mockdata. You can do this by executing this command:
+
+`make mockdata`
+
+
+After making sure all the packages are installed and the databse is filled with the mockdata, you can start the docker container. Now you can run the end-to-end tests by executing this command in the frontend directory:
 
 `npx cypress open`
 
