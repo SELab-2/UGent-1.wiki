@@ -80,4 +80,4 @@ After making sure all the packages are installed, you first start the docker con
 
 `npx cypress open`
 
-Here you select 
+Here you select E2E Testing, after this you can select any browser, this step does not matter. When you arrive on the homescreen you can select the specific tests you want to run, or you can run all of the tests.
