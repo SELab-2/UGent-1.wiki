@@ -59,6 +59,24 @@ Successful action response codes: status.HTTP_200_OK, HTTP_201_CREATED, HTTP_204
 
 ## Component tests
 
+To run the component tests in the docker container you can run this command:
+
+`make componenttest`
+
+Or:
+
+`docker exec -it pigeonhole-frontend npx jest`
 
 
 ## End-to-end tests
+
+To run the end-to-end tests you first need to make sure you have all packages installed in the correct directory:
+
+`cd frontend/`
+`npm i`
+
+After making sure all the packages are installed, you first start the docker container, after this you can run the end-to-end tests by running this command in the frontend directory:
+
+`npx cypress open`
+
+Here you select 
