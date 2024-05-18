@@ -72,8 +72,9 @@ Or:
 
 To run the end-to-end tests you first need to make sure you have all packages installed in the correct directory:
 
-`cd frontend/
-npm i`
+`cd frontend/`
+
+`npm i`
 
 After making sure all the packages are installed, you first start the docker container, after this you can run the end-to-end tests by running this command in the frontend directory:
 
