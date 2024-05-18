@@ -55,3 +55,4 @@ Successful action response codes: status.HTTP_200_OK, HTTP_201_CREATED, HTTP_204
 
 
 
+# Frontend testing
