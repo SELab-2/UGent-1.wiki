@@ -1,7 +1,14 @@
+# Bestandsstructuur
+
 ```
 + path/to/file.extension
 ```
 > Dit bestand is verplicht aanwezig
+
+```
++ path/to/folder/*.extension
+```
+> Deze folder bevat enkel bestanden met de aangeduide extension
 
 ```
 ~ path/to/file.extension
@@ -12,16 +19,20 @@
 
 ```
 - path/to/file.extension
-- .extension
 ```
-> dit bestand / deze extensie is niet toegestaan
+> dit bestand is niet toegestaan
 
 ```
-- folders
+- path/to/folder/*.extension
 ```
-> er mogen geen mappen in de indiening, enkel een verzameling bestanden.
+> Deze extension is niet toegstaan in de folder path/to/folder
+
+# Response backend
+
+Eens een submission is ingediend, antwoord de server met een JSON-response met feedback:
 
 ```
-- rest
+{
+    'succes': 0
+}
 ```
-> enkel expliciet toegestane bestanden worden aanvaard.
