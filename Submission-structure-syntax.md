@@ -33,6 +33,13 @@ Eens een submission is ingediend, antwoord de server met een JSON-response met f
 
 ```
 {
-    'succes': 0
+    'succes': 0,
+    0: [],
+    1: [],
+    2: [],
+    3: []
 }
+
+> succes kan 0 zijn (Alle bestanden kloppen) of een 1 (Er zijn fouten bij de indiening)
+> 0 kan
 ```
