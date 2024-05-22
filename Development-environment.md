@@ -7,29 +7,31 @@
 The .env file contains all kinds of settings for the frontend, backend and database. An example setup for development looks like this:
 
 ```#./.env
-DATABASE=postgres
 DEBUG=1
-DJANGO_ALLOWED_HOSTS='localhost example.com 127.0.0.1 [::1] django'
-DJANGO_SUPERUSER_EMAIL=abc@example.com
+SLASHAPI=0
+SECRET_KEY=development_key
+DJANGO_ALLOWED_HOSTS='localhost 127.0.0.1 [::1] django example.com localhost:3000 localhost:8000'
+SQL_ENGINE=django.db.backends.postgresql
+SQL_DATABASE=pigeonhole_dev
+SQL_USER=pigeonhole
+SQL_PASSWORD=password
+SQL_HOST=pigeonhole-database
+SQL_PORT=5432
+DATABASE=postgres
 DJANGO_SUPERUSER_PASSWORD=abc
+DJANGO_SUPERUSER_EMAIL=abc@example.com
+OAUTH_CLIENT_ID=[CENSORED]
+OAUTH_TENANT_ID=[CENSORED]
+OAUTH_CLIENT_SECRET=[CENSORED]
 FRONTEND_URL=http://localhost:3000
 NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
+NEXT_PUBLIC_SERVER_URL=http://pigeonhole-backend:8000
 NEXT_PUBLIC_REDIRECT_URL=/redirect
-OAUTH_CLIENT_ID=1234
-OAUTH_CLIENT_SECRET=1234
-OAUTH_TENANT_ID=1234
-REGISTRY_NAME=sel2-1.ugent.be:2002
-REGISTRY_PASSWORD=testding
-REGISTRY_URL=https://sel2-1.ugent.be:2002
-REGISTRY_USER=test
-SECRET_KEY=development_key
-SQL_DATABASE=pigeonhole_dev
-SQL_ENGINE=django.db.backends.postgresql
-SQL_HOST=pigeonhole-database
-SQL_PASSWORD=password
-SQL_PORT=5432
-SQL_USER=pigeonhole
-SUBMISSIONS_PATH=./backend/uploads/submissions/
+SUBMISSIONS_PATH=/data/submissions
+REGISTRY_URL=http://localhost:5000
+REGISTRY_NAME=localhost:5000
+REGISTRY_USER=[CENSORED]
+REGISTRY_PASSWORD=[CENSORED]
 ```
 
 > Notice the Django superuser credentials are inputted here.
